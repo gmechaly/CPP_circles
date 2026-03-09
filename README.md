@@ -61,8 +61,9 @@ The goal of these modules is to master memory management, class design, and the 
 
 ## 🚀 How to use
 Each module is contained in its own directory with its own `Makefile`.
+Example :
 ```bash
-cd cpp_module_0X/ex00
+cd cpp03/ex01
 make
-./program_name
+./ScavTrap
 ```
