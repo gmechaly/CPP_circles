@@ -1,7 +1,7 @@
 # 42 Common Core: C++ Modules
 
 ## 📖 Overview
-This repository contains the complete series of **C++ modules** from the 42 School Common Core. This journey marks the transition from procedural programming in C to **Object-Oriented Programming (OOP)** and advanced template metaprogramming in **C++ 98**.
+This repository contains the (ongoing) series of **C++ modules** from the 42 School Common Core. This journey marks the transition from procedural programming in C to **Object-Oriented Programming (OOP)** and advanced template metaprogramming in **C++ 98**.
 
 The goal of these modules is to master memory management, class design, and the Standard Template Library (STL) while respecting the strict constraints of the 42 Network.
 
