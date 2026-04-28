@@ -26,13 +26,13 @@ The goal of these modules is to master memory management, class design, and the 
 * **Key Concepts:** Public inheritance, Base and Derived classes, and constructor/destructor chaining.
 
 ### [Module 04: Subtype Polymorphism]
-*The power of virtual functions.*
+*Discovering the **virtual** keyword.*
 * **Key Concepts:** **Abstract classes**, Interfaces, Virtual destructors, and Deep vs Shallow copies.
 
 
 
 ### [Module 05: Exceptions]
-*Robust error handling.*
+*New way of handling errors.*
 * **Key Concepts:** Try/Catch blocks, Custom Exception classes, and the "Bureaucracy" logic.
 
 ### [Module 06: Type Casting]
@@ -47,7 +47,7 @@ The goal of these modules is to master memory management, class design, and the 
 *Introduction to the STL.*
 * **Key Concepts:** STL Containers (`vector`, `list`, `map`), Iterators, and Algorithms (searching, sorting).
 
-### [Module 09: STL Mastery]
+### [Module 09: STL Mastery] (in progress)
 *Advanced data structures and performance.*
 * **Key Concepts:** Large scale data parsing, choosing the right container for specific constraints (RPN, PmergeMe).
 
